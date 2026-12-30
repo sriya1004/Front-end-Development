@@ -1,0 +1,40 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.task-container {
+    display: flex;
+    gap: 20px;
+}
+
+.task-card {
+    background-color: lightblue;
+    padding: 20px;
+    flex: 1;
+    text-align: center;
+}
+
+/* Tablet screens */
+
+@media (max-width: 768px) {
+
+    .task-card {
+        flex: 1 1 280px;
+    }
+
+}
+
+/* Mobile screens */
+
+@media (max-width: 600px) {
+
+    .task-container {
+        flex-direction: column;
+    }
+
+}

@@ -1,0 +1,15 @@
+.container {
+    background-color: lightyellow;
+    padding-left: 10px;
+    padding-right: 20px;
+    padding-top: 30px;
+    padding-bottom: 40px;
+}
+.task-box {
+    background: lightblue;
+    marign: 10px;
+    border: 2px dashed purple;
+    border-width: 2px;
+    padding: 50px;
+    
+}

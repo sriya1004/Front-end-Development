@@ -1,0 +1,65 @@
+/* CSS VARIABLES */
+
+:root {
+    --primary-color:rgb(240, 155, 240);
+    --secondary-color: rgb(181, 204, 233);
+    --text-color:rgb(23, 16, 16);
+    --border-color:rgb(249, 163, 203);
+    --border-style: dotted;
+    --card-padding: 20px;
+    --card-gap: 20px;
+}
+
+/* GENERAL STYLING */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color:lightgray;
+    color: var(--text-color);
+}
+
+/* HEADER */
+
+header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* MAIN SECTION */
+
+main {
+    padding: 30px;
+}
+
+/* TASK GRID */
+
+.task-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--card-gap);
+    border-style: var(--border-style);
+}
+
+/* TASK CARDS */
+
+.task-card {
+    background-color: var(--secondary-color);
+    border: 2px solid var(--border-color);
+    padding: var(--card-padding);
+    border-radius: 8px;
+    border-style: var(--border-style);
+}
+
+/* FOOTER */
+
+footer {
+    background-color: var(--primary-color);
+    border: 2px solid var(--border-color);
+    color: white;
+    text-align: center;
+    border-style: var(--border-style);
+    padding: 15px;
+}

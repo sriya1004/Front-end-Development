@@ -1,0 +1,11 @@
+let product = {
+    productName: "Laptop",
+    price: 50000,
+    quantity: 2
+};
+
+let {productName, price, quantity} = product;
+
+console.log(productName);
+console.log(price);
+console.log(quantity);

@@ -1,0 +1,8 @@
+let subjects = ["Java", "Python", "Maths", "English"];
+
+let [a, b, c, d] = subjects;
+
+console.log(a);
+console.log(b);
+console.log(c);
+console.log(d);

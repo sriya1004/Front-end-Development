@@ -1,0 +1,49 @@
+/* GENERAL STYLING */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f2f5fa;
+    color: #333333;
+}
+
+/* HEADER */
+
+header {
+    background-color: #dc99ef;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* MAIN SECTION */
+
+main {
+    padding: 30px;
+}
+
+/* TASK GRID */
+
+.task-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* TASK CARDS */
+
+.task-card {
+    background-color: rgb(219, 200, 240);
+    border: 2px solid #9eb9f4;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #b7c9ef;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

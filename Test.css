@@ -1,0 +1,14 @@
+/* CSS SELECTORS - 3 TYPES 
+
+1. Element Selector
+And this is applied in LESSON-4-with-style1.html file.
+*/
+h1{
+    color: blue;
+}
+h2{
+    color: red;
+}
+p{
+    color: green;
+}
